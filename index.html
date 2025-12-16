@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Expense Tracker</h2>
+
+      <form id="expenseForm">
+        <input type="text" id="title" placeholder="Expense title" />
+        <input type="number" id="amount" placeholder="Amount" />
+        <button type="submit">Add Expense</button>
+      </form>
+
+      <h3>Total: $<span id="total">0</span></h3>
+
+      <ul id="expenseList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
